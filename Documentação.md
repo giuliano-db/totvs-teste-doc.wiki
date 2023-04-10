@@ -31,7 +31,8 @@ Outra forma seria iniciar os container separadamente. O Dockerfile de cada ambie
 
 
 3. Código-fonte
-   Outra forma seria baixar o código-fonte de cada aplicação, fazer a compilação local e executar.
+
+   Outra forma seria baixar o código-fonte de cada aplicação, fazer a compilação local e executá-los conforme cada tecnologia (SpringBoot e Angular).
    
    https://github.com/giuliano-db/totvs-teste-backend
 
