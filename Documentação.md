@@ -1,7 +1,7 @@
 ## Teste para Desenvolvedor Java TOTVS.
 
 
-* Iniciar a aplicação:
+### * Iniciar a aplicação:
 1. Docker-compose
 
 Para iniciar as aplicações basta baixar o projeto totvs-teste-doc (https://github.com/giuliano-db/totvs-teste-doc.git) e executar o docker-composer.yaml através do comando:
@@ -39,7 +39,7 @@ Outra forma seria iniciar os container separadamente. O Dockerfile de cada ambie
 
 
 
-* Executar a aplicação:
+### * Executar a aplicação:
 
 Acessar pelo navegador: **http://localhost**
 
