@@ -1,6 +1,5 @@
-## Documentação
+## Teste para Desenvolvedor Java TOTVS.
 
-Teste para Desenvolvedor Java TOTVS.
 
 * Iniciar a aplicação:
 1. Docker-compose
