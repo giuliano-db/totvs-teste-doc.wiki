@@ -9,7 +9,6 @@ Para iniciar as aplicações basta baixar o projeto totvs-teste-doc (https://git
 
 Será iniciado dois container, um com _frontend_ e outro com _backend_.
 
-Acessar pelo navegador: **http://localhost**
 
 2. Docker
 
@@ -29,6 +28,21 @@ Outra forma seria iniciar os container separadamente. O Dockerfile de cada ambie
    `$ sudo docker build -t totvs-frontend .`
 
    `$ sudo docker run -p 80:80 totvs-frontend`
+
+
+3. Código-fonte
+   Outra forma seria baixar o código-fonte de cada aplicação, fazer a compilação local e executar.
+   https://github.com/giuliano-db/totvs-teste-backend
+   https://github.com/giuliano-db/totvs-teste-frontend
+
+
+
+* Executar a aplicação:
+
+Acessar pelo navegador: **http://localhost**
+
+Existe a opção para testar somente os serviços via SWAGGER através da url:
+**http://localhost:8080/swagger-ui/**
 
 
 ![](https://github.com/giuliano-db/totvs-teste-doc/blob/main/frontend/totvs-logo-4.png)
