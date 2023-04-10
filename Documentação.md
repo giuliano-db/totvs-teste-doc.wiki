@@ -3,12 +3,14 @@
 
 * Iniciar a aplicação:
 1. Docker-compose
+
 Para iniciar as aplicações basta baixar o projeto totvs-teste-doc (https://github.com/giuliano-db/totvs-teste-doc.git) e executar o docker-composer.yaml através do comando:
 ` sudo docker-compose up`
 Será iniciado dois container, um com _frontend_ e outro com _backend_.
 Acessar pelo navegador: **http://localhost**
 
 2. Docker
+
 Outra forma seria iniciar os container separadamente. O Dockerfile de cada ambiente encontra-se no projeto de documentação (https://github.com/giuliano-db/totvs-teste-doc.git)
 * Backend:
    `$ cd totvs-teste-doc/backend`
