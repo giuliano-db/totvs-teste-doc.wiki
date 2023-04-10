@@ -22,6 +22,7 @@ Outra forma seria iniciar os container separadamente. O Dockerfile de cada ambie
    `$ sudo docker run -p 8080:8080 totvs-backend`
 
 * Frontend:
+
    `$ cd totvs-teste-doc/frontend`
 
    `$ sudo docker build -t totvs-frontend .`
