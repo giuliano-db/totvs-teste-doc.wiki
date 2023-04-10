@@ -15,11 +15,11 @@ Acessar pelo navegador: **http://localhost**
 Outra forma seria iniciar os container separadamente. O Dockerfile de cada ambiente encontra-se no projeto de documentação (https://github.com/giuliano-db/totvs-teste-doc.git)
 * Backend:
 
-   `$ cd totvs-teste-doc/backend
+   `$ cd totvs-teste-doc/backend`
 
-   $ sudo docker build -t totvs-backend .
+  ` $ sudo docker build -t totvs-backend .`
 
-   $ sudo docker run -p 8080:8080 totvs-backend`
+   `$ sudo docker run -p 8080:8080 totvs-backend`
 
 * Frontend:
    `$ cd totvs-teste-doc/frontend`
